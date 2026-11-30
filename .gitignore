@@ -16,3 +16,6 @@
 # virtual environments
 venv/
 .venv/
+
+# github page
+site/
